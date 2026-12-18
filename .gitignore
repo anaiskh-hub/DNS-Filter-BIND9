@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# Projet DNS Filter BIND9
+# ==========================================
+
+# Cles privees et certificats sensibles
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Configuration sensible BIND9
+rndc.key
+rndc.conf
+*.jnl
+
+# Variables sensibles
+.env.*
+!.env.example
+secrets/
+
+# Bases de donnees locales
+*.sqlite
+*.sqlite3
+database/*.db
+
+# Journaux et donnees personnelles
+logs/
+data/private/
+
+# Machines virtuelles
+*.vdi
+*.vmdk
+*.vbox
+*.ova
+*.iso
