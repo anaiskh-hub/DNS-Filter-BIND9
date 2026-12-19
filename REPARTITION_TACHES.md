@@ -69,7 +69,7 @@ DNS, cache, récursion, forwarders, fichiers de zone, RPZ, Views, ACL, RNDC, dae
 
 ---
 
-## 3. Backend, base de données et administration
+## 2. Backend, base de données et administration
 
 ### Tâche 1 : Initialisation du backend
 
@@ -147,7 +147,7 @@ Flask, SQLAlchemy, SQLite, authentification, autorisation, RBAC, sessions, hacha
 
 ---
 
-## 4.  Interfaces, supervision et déploiement sécurisé
+## 3.  Interfaces, supervision et déploiement sécurisé
 
 ### Tâche 1 : Conception des interfaces
 
@@ -232,7 +232,7 @@ Les membres pourront commencer leurs développements avec des données fictives 
 
 
 
-## 5. Organisation du travail sur 14 jours
+## 4. Organisation du travail sur 14 jours
 
 | J1–J2 | VM, réseau, BIND9 | Flask, base de données, authentification | Maquettes, structure web, HTTPS |
 | J3–J4 | RPZ, blacklists, exceptions | Gestion des listes et des comptes | Interfaces et étude des journaux |
@@ -242,7 +242,7 @@ Les membres pourront commencer leurs développements avec des données fictives 
 | J11–J12 | Sécurité et corrections | Sécurité et corrections | Déploiement et corrections |
 | J13–J14 | Documentation et soutenance | Documentation et soutenance | Documentation et soutenance |
 
-## 7. Organisation quotidienne
+## 5. Organisation quotidienne
 
 Chaque jour, nous réaliserons un point collectif de 15 à 20 minutes.
 
@@ -258,7 +258,7 @@ Chaque membre présentera :
 Chaque fonctionnalité terminée fera l'objet d'une vérification par un autre membre.
 
 
-## 8. Responsabilités collectives
+## 6. Responsabilités collectives
 
 - [ ] Comprendre les besoins du professeur.
 - [ ] Valider les choix techniques.
@@ -273,7 +273,7 @@ Chaque fonctionnalité terminée fera l'objet d'une vérification par un autre m
 - [ ] Préparer la présentation.
 - [ ] S'entraîner aux questions de soutenance.
 
-## 9. Critères de validation d'une tâche
+## 7. Critères de validation d'une tâche
 
 Une tâche sera considérée comme terminée uniquement si :
 
@@ -285,7 +285,7 @@ Une tâche sera considérée comme terminée uniquement si :
 - Les mesures de sécurité nécessaires sont appliquées.
 - Un autre membre a vérifié le travail.
 
-## 11. Priorités du projet
+## 8. Priorités du projet
 
 Notre priorité est de construire une première solution fonctionnelle permettant d'administrer BIND9 depuis une interface web sécurisée.
 
