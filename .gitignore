@@ -248,7 +248,7 @@ secrets/
 database/*.db
 
 # Journaux et donnees personnelles
-logs/
+/logs/
 data/private/
 
 # Machines virtuelles
@@ -257,3 +257,4 @@ data/private/
 *.vbox
 *.ova
 *.iso
+*.db
